@@ -1,0 +1,16 @@
+{"Aliments":[
+      {
+        "Id": "1",
+        "Libelle": "Item Title: 1",
+        "Quantite": "Item Subtitle: 1",
+        "Points": "Assets/LightGray.png",
+        "Categorie" : "re, enim a cursus convallis, neque turpis malesuada erat, ut adipiscing "
+      },
+        {
+        "Id": "2",
+        "Libelle": "Item Title: 1",
+        "Quantite": "Item Subtitle: 1",
+        "Points": "Assets/LightGray.png",
+        "Categorie" : "re, enim a cursus convallis, neque turpis malesuada erat, ut adipiscing "
+      }
+        ]}
